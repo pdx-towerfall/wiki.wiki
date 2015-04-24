@@ -1,2 +1,2 @@
 
-"It's not whether you win or lost, but how angry you can make Paul."
+"It's not whether you win or lose, but how angry you can make Paul."
