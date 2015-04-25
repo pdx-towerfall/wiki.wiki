@@ -5,6 +5,8 @@ Only variations on the default state are listed. All other settings are left as 
 - Free Aiming: on
 - Exploding Corpses: on
 - Time Limit: off
+- Autobalance: off
+- No shields
 
 ## New Player Exception
 
