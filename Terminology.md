@@ -7,3 +7,5 @@
 4. "Threefer" - To kill all three other opponents in 4-way FFA play. Related terms:
   1. "Comprehensive Threefer" - when all three kills are captured in the replay
   2. "Sloppy Threefer" - when you get three kills but also die in the process
+
+5. "Stagger" - When a player times his/her shots such that one arrow arrives on target, forcing the target to use his/her dodge to catch the arrow, and another arrow arrives immediately after the dodge window has closed (before the target can react again), killing the target.
