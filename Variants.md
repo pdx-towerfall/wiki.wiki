@@ -7,6 +7,7 @@ Only variations on the default state are listed. All other settings are left as 
 - Time Limit: off
 - Autobalance: off
 - No shields
+- Dark Orb: off
 
 ## New Player Exception
 
