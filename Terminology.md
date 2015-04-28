@@ -15,4 +15,4 @@ Related terms:
 
 **Stagger**: When a player times his/her shots such that one arrow arrives on target, forcing the target to use his/her dodge to catch the arrow, and another arrow arrives immediately after the dodge window has closed (before the target can react again), killing the target.
 
-**'Round the World**: Play all maps in order in a single session.
+**Around the World**: Play all maps in order in a single session.
